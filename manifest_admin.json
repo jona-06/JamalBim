@@ -1,14 +1,14 @@
 ﻿{
     "edition":  "Admin",
-    "updatedAt":  "2026-11-21",
-    "suiteVersion":  "3.8.8",
+    "updatedAt":  "2026-12-01",
+    "suiteVersion":  "3.9.0",
     "downloadUrl":  "https://github.com/jona-06/JamalBim/releases/latest/download/Payload_Admin.zip",
     "components":  [
                        {
                            "id":  "Suite",
                            "name":  "Пакет JamalBim",
                            "category":  "Ядро",
-                           "version":  "3.8.8",
+                           "version":  "3.9.0",
                            "description":  "Версия сборки: все модули плагина обновляются вместе"
                        },
                        {
@@ -22,7 +22,7 @@
                            "id":  "TrayApp",
                            "name":  "Менеджер обновлений",
                            "category":  "Служба",
-                           "version":  "3.8.8",
+                           "version":  "3.9.0",
                            "description":  "Фоновый агент в трее для автоматической проверки и безопасной установки обновлений"
                        },
                        {
@@ -80,6 +80,13 @@
                            "category":  "Утилиты",
                            "version":  "1.5",
                            "description":  "Генерация принципиальных схем обвязки узлов и коллекторов на чертежных видах"
+                       },
+                       {
+                           "id":  "SchematicEditor",
+                           "name":  "Принципиальные схемы",
+                           "category":  "Утилиты",
+                           "version":  "1.0",
+                           "description":  "Полноэкранный 2D CAD/MEP-редактор принципиальных схем ИТП и ОВ/ВК с библиотекой 154 УГО, редактором УГО и выгрузкой в чертёжный вид"
                        },
                        {
                            "id":  "EquipmentTag",
