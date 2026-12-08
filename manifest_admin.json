@@ -1,14 +1,14 @@
 ﻿{
     "edition":  "Admin",
-    "updatedAt":  "2026-12-05",
-    "suiteVersion":  "4.3.1",
+    "updatedAt":  "2026-12-08",
+    "suiteVersion":  "4.3.2",
     "downloadUrl":  "https://github.com/jona-06/JamalBim/releases/latest/download/Payload_Admin.zip",
     "components":  [
                        {
                            "id":  "Suite",
                            "name":  "Пакет JamalBim",
                            "category":  "Ядро",
-                           "version":  "4.3.1",
+                           "version":  "4.3.2",
                            "description":  "Версия сборки: все модули плагина обновляются вместе"
                        },
                        {
@@ -22,7 +22,7 @@
                            "id":  "TrayApp",
                            "name":  "Менеджер обновлений",
                            "category":  "Служба",
-                           "version":  "4.3.1",
+                           "version":  "4.3.2",
                            "description":  "Фоновый агент в трее для автоматической проверки и безопасной установки обновлений"
                        },
                        {
@@ -108,6 +108,13 @@
                            "category":  "Утилиты",
                            "version":  "1.0",
                            "description":  "Контекстная панель 3D-трассировки, уклонов, копирования/вставки узлов и временных разрезов для Revit 2025–2027 (плюс строка диаметров и отметки в Revit 2027)"
+                       },
+                       {
+                           "id":  "FileBrowser",
+                           "name":  "Проводник Revit",
+                           "category":  "Утилиты",
+                           "version":  "1.0",
+                           "description":  "Встроенная замена окон «Открыть», «Сохранить как» и «Загрузить семейство» с избранным, 3D-превью, каталогами типоразмеров и проверкой версии Revit"
                        },
                        {
                            "id":  "TableImporter",
